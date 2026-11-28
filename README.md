@@ -70,3 +70,4 @@ python manage.py check
 
 Loyiha boshlang‘ich ishlab chiqarishga yaqin kod sifatida tayyorlandi; haqiqiy internet serveriga joylash, SMTP, tashqi AI, virus skaneri, to‘liq CI/CD va penetration test hali alohida sozlashni talab qiladi. Demo kitoblar yoki testlar avtomatik qo‘shilmaydi — administrator ularni boshqaruv panelidan kiritadi.
 # URGANCH-DAVLAT-PEDAGOGIKA-INSTITUTI-AKADEMIK-LITSEYI-ii
+# urganch-pedagogika-litseyiii
